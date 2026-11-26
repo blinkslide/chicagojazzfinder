@@ -1,0 +1,9 @@
+Notation powered by Verovio, the music engraving library developed at the RISM Digital Center and by its contributors.
+
+https://www.verovio.org/
+Version: 6.3.0-425dd7b (official browser bundle downloaded 2026-10-28).
+Distribution: https://www.verovio.org/javascript/latest/verovio-toolkit-wasm.js
+Source for this build: https://github.com/rism-digital/verovio/tree/425dd7b
+License: GNU Lesser General Public License version 3; see COPYING and COPYING.LESSER in this directory.
+
+The bundled library is unmodified and loaded as a separate script. Its copyright and license notices remain applicable. This app's recipe generator and UI are separate from the Verovio library.
