@@ -1,0 +1,76 @@
+/* Windows 95: system colors, square controls, raised and sunken edges. */
+@media screen {
+:root{--ink:#000;--muted:#444;--line:#808080;--accent:#000080;--green:#000080;color:#000;background:#008080;font-family:Tahoma,"Microsoft Sans Serif",Arial,sans-serif}
+body{background:#008080;padding:8px;color:#000}
+*{border-radius:0!important;text-shadow:none}
+.topbar{height:38px;min-height:38px;background:#000080;border:2px solid;border-color:#fff #404040 #404040 #fff;padding:0 8px;box-shadow:none;color:white}
+.brand{color:white;font:bold 14px Tahoma,Arial,sans-serif;letter-spacing:0;gap:7px}
+.brand:before{transform:none;width:13px;height:13px;border:1px solid white;background:repeating-linear-gradient(0deg,#fff 0 1px,#000080 1px 3px);box-shadow:none}
+.topbar .topactions>span{color:#fff;font:11px Tahoma,Arial,sans-serif}
+.workspace{height:calc(100dvh - 54px);background:#c0c0c0;border:2px solid;border-color:#fff #404040 #404040 #fff;box-shadow:none}
+.controls,.studio{background:#c0c0c0;color:#000;scrollbar-color:#c0c0c0 #dfdfdf}
+.controls{border-color:#808080;padding:8px}.studio{padding:9px}
+.controlsection{border-color:#808080}.controlsection h2,summary,.exportcard h3{color:#000;letter-spacing:0;font-weight:bold}
+.help,.tiny,label,.sidebarfoot,.levelheader span,.tempo,.transport #sizeInfo,.transport .pager,.explainer p,.explainer a,.controls label{color:#222;font-family:Tahoma,Arial,sans-serif}
+button,.primary,.playbutton,.textbutton,.seednote button,.levelheader button{background:#c0c0c0;color:#000;border:2px solid;border-color:#fff #404040 #404040 #fff;box-shadow:inset -1px -1px #808080,inset 1px 1px #dfdfdf;font:11px Tahoma,Arial,sans-serif}
+button:hover,.primary:hover,.playbutton:hover,.textbutton:hover{background:#d0d0d0;color:#000;border-color:#fff #404040 #404040 #fff}
+button:active,button[aria-pressed=true],.transport #depthTabs button.active,.playbutton.playing,.link-toggle[aria-pressed=true]{background:#dfdfdf;color:#000;border-color:#404040 #fff #fff #404040;box-shadow:inset 1px 1px #808080;transform:none}
+button:disabled{opacity:1;color:#808080;text-shadow:1px 1px #fff;cursor:default}
+input,select,.controls input,.controls select,.seednote .pitch-controls input{color:#000;background:#fff;color-scheme:light;border:2px solid;border-color:#808080 #fff #fff #808080;box-shadow:inset 1px 1px #404040;font-family:Tahoma,Arial,sans-serif}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:1px dotted #000;outline-offset:-4px}
+.level,.meter-controls{background:#c0c0c0;border:1px solid #808080;box-shadow:1px 1px #fff;border-left:1px solid #808080}
+.meter-controls legend,.pitch-shell>span{color:#000;font-family:Tahoma,Arial,sans-serif}
+.pitch-shell,.seednote .seed-duration{background:#fff;border:2px solid;border-color:#808080 #fff #fff #808080;box-shadow:none}
+.pitch-shell>span{font-weight:bold}.pitch-shell>button{padding:0 3px;min-height:16px}
+.durations-linked .seednote{background:#dfdfdf;border:2px solid;border-color:#808080 #fff #fff #808080;box-shadow:none}
+.durations-linked .pitch-shell{background:transparent;border:0}.durations-linked .seed-duration{background:white;border-color:#808080 #fff #fff #808080}
+.link-toggle{color:#000;background:#c0c0c0}.orderletters span{background:#fff;color:#000;border:2px solid;border-color:#808080 #fff #fff #808080;box-shadow:none;font-family:"Courier New",monospace}
+.studiohead h1{color:#000;font:bold 11px Tahoma,Arial,sans-serif;text-transform:none;letter-spacing:0}.output-indicator{color:#333;letter-spacing:0}.output-indicator:before{background:#008000;box-shadow:none}
+.scorecard{background:white;border:2px solid;border-color:#808080 #fff #fff #808080;box-shadow:inset 1px 1px #404040}
+.scoretoolbar,.scorefoot{background:#c0c0c0;border-color:#808080;color:#000}.scoretoolbar h2{color:#000;font:bold 14px Tahoma,Arial,sans-serif}.scoretoolbar .tiny{color:#333;font:11px/1.5 Tahoma,Arial,sans-serif}
+#notation{background:#fff;scrollbar-color:#c0c0c0 #dfdfdf}.scorefoot{font-family:Tahoma,Arial,sans-serif}.check input{accent-color:#000080}
+.controls::-webkit-scrollbar,#notation::-webkit-scrollbar{width:16px}.controls::-webkit-scrollbar-thumb,#notation::-webkit-scrollbar-thumb{background:#c0c0c0;border:2px outset #dfdfdf}
+#message{background:#ffffe1;color:#000;border-color:#808080}.transport .pager{border-color:#808080}
+@media(min-width:1001px){.settings .controlsection{padding-top:5px;padding-bottom:5px}.settings .detailbody{gap:3px}}
+@media(max-width:1000px){.workspace{height:calc(100dvh - 54px)}.topbar{min-height:38px}.topbar .brand{font-size:12px}.mobile-switch button[aria-pressed=true]{background:#dfdfdf;color:#000;border-color:#404040 #fff #fff #404040}}
+}
+@media screen{
+.sectionhead .eyebrow{color:#444;letter-spacing:.08em}.controls .hint{color:#000;border-color:#808080;background:#c0c0c0}
+.seednote .pitch-controls button{color:#000;background:#c0c0c0;border:1px solid;border-color:#fff #404040 #404040 #fff;box-shadow:none;padding:0;font:bold 12px Tahoma,Arial,sans-serif}
+}
+@media screen{.controls .help-hint{color:#000;background:#c0c0c0;border-color:#808080}}
+/* Preview controls live beside the score description, not in the seed editor. */
+@media screen{
+.scoretoolbar{display:flex;align-items:flex-start;flex-wrap:wrap;gap:10px 16px;padding:10px 12px}
+.scoretoolbar>div{flex:1 1 200px;min-width:0}
+.scoretoolbar .score-transport{flex:1 1 285px;min-width:0;display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:0;padding:0;border:0}
+.score-transport .expansion{width:100%;margin:0;gap:5px;display:flex;align-items:center;flex-wrap:wrap}
+.score-transport #depthTabs{gap:3px}.score-transport #depthTabs button{padding:3px 7px;min-height:25px}
+.score-transport #sizeInfo{width:auto;margin:0;font-size:11px}
+.score-transport .soundtools{display:flex;gap:5px;flex:1 1 145px;margin:0}
+.score-transport .soundtools select{min-width:0;width:50%;padding:4px;font-size:12px;height:28px}
+.score-transport .playtools{display:flex;align-items:center;flex:1 1 140px;gap:6px;margin:0}
+.score-transport .tempo{white-space:nowrap;font-size:11px;gap:4px}.score-transport .tempo input{width:55px;height:28px;padding:4px;font-size:12px}
+.score-transport .playbutton{min-height:28px;padding:4px 8px;flex:1}
+.score-transport .pager{width:100%;margin:0;padding:0;border:0;justify-content:flex-end;gap:6px;font:11px Tahoma,Arial,sans-serif}
+.score-transport .pager button{min-height:24px;padding:2px 9px}
+}
+@media screen{
+.linked-help{min-height:22px;width:22px;padding:0;margin-left:0;font-weight:bold}
+#linkedHelp{max-width:min(360px,calc(100vw - 40px));padding:0 14px 14px;background:#c0c0c0;color:#000;border:2px solid;border-color:#fff #404040 #404040 #fff;box-shadow:3px 3px #0006;font:14px/1.5 Tahoma,Arial,sans-serif}
+#linkedHelp h2{background:#000080;color:#fff;font:bold 14px Tahoma,Arial,sans-serif;margin:2px -12px 12px;padding:5px 7px}
+#linkedHelp p{margin:12px 0}#linkedHelp button{display:block;margin-left:auto;padding:4px 18px}
+#linkedHelp::backdrop{background:#0002}
+}
+@media screen{
+.panel-toggles{display:flex;gap:5px}.panel-toggles button{min-height:24px;padding:3px 7px}
+@media(min-width:1001px){
+body.hide-left .workspace{grid-template-columns:0 minmax(0,1fr) 280px}
+body.hide-right .workspace{grid-template-columns:340px minmax(0,1fr) 0}
+body.hide-left.hide-right .workspace{grid-template-columns:0 minmax(0,1fr) 0}
+body.hide-left .generation,body.hide-right .settings{display:none}
+.studio{grid-column:2}.generation{grid-column:1}.settings{grid-column:3}
+}
+@media(max-width:1000px){.panel-toggles{display:none}.topbar{height:88px;min-height:88px}.workspace{height:calc(100dvh - 104px)}.topbar .topactions{gap:4px}.topbar .topactions>span{display:none}}
+}
+@media screen{.rest-hint{margin:5px 0 2px;color:#222;font:12px/1.4 Tahoma,Arial,sans-serif}}

@@ -1,0 +1,810 @@
+{
+  "cells": [
+    [
+      {
+        "step": "D",
+        "alter": 1,
+        "octave": 3
+      },
+      {
+        "step": "F",
+        "alter": 0,
+        "octave": 3
+      },
+      {
+        "step": "G",
+        "alter": 0,
+        "octave": 3
+      },
+      {
+        "step": "A",
+        "alter": 0,
+        "octave": 3
+      }
+    ],
+    [
+      {
+        "step": "C",
+        "alter": 0,
+        "octave": 3
+      },
+      {
+        "step": "D",
+        "alter": 0,
+        "octave": 3
+      },
+      {
+        "step": "E",
+        "alter": 0,
+        "octave": 3
+      },
+      {
+        "step": "F",
+        "alter": 1,
+        "octave": 3
+      }
+    ],
+    [
+      {
+        "step": "A",
+        "alter": 0,
+        "octave": 2
+      },
+      {
+        "step": "B",
+        "alter": 0,
+        "octave": 2
+      },
+      {
+        "step": "C",
+        "alter": 1,
+        "octave": 3
+      },
+      {
+        "step": "D",
+        "alter": 1,
+        "octave": 3
+      }
+    ],
+    [
+      {
+        "step": "G",
+        "alter": -1,
+        "octave": 2
+      },
+      {
+        "step": "A",
+        "alter": -1,
+        "octave": 2
+      },
+      {
+        "step": "B",
+        "alter": -1,
+        "octave": 2
+      },
+      {
+        "step": "C",
+        "alter": 0,
+        "octave": 3
+      }
+    ],
+    [
+      {
+        "step": "F",
+        "alter": 0,
+        "octave": 3
+      },
+      {
+        "step": "G",
+        "alter": 0,
+        "octave": 3
+      },
+      {
+        "step": "A",
+        "alter": 0,
+        "octave": 3
+      },
+      {
+        "step": "B",
+        "alter": 0,
+        "octave": 3
+      }
+    ],
+    [
+      {
+        "step": "D",
+        "alter": 0,
+        "octave": 3
+      },
+      {
+        "step": "E",
+        "alter": 0,
+        "octave": 3
+      },
+      {
+        "step": "F",
+        "alter": 1,
+        "octave": 3
+      },
+      {
+        "step": "G",
+        "alter": 1,
+        "octave": 3
+      }
+    ],
+    [
+      {
+        "step": "B",
+        "alter": 0,
+        "octave": 2
+      },
+      {
+        "step": "C",
+        "alter": 1,
+        "octave": 3
+      },
+      {
+        "step": "D",
+        "alter": 1,
+        "octave": 3
+      },
+      {
+        "step": "F",
+        "alter": 0,
+        "octave": 3
+      }
+    ],
+    [
+      {
+        "step": "A",
+        "alter": -1,
+        "octave": 2
+      },
+      {
+        "step": "B",
+        "alter": -1,
+        "octave": 2
+      },
+      {
+        "step": "C",
+        "alter": 0,
+        "octave": 3
+      },
+      {
+        "step": "D",
+        "alter": 0,
+        "octave": 3
+      }
+    ],
+    [
+      {
+        "step": "G",
+        "alter": 0,
+        "octave": 3
+      },
+      {
+        "step": "A",
+        "alter": 0,
+        "octave": 3
+      },
+      {
+        "step": "B",
+        "alter": 0,
+        "octave": 3
+      },
+      {
+        "step": "D",
+        "alter": -1,
+        "octave": 4
+      }
+    ],
+    [
+      {
+        "step": "E",
+        "alter": 0,
+        "octave": 3
+      },
+      {
+        "step": "G",
+        "alter": -1,
+        "octave": 3
+      },
+      {
+        "step": "A",
+        "alter": -1,
+        "octave": 3
+      },
+      {
+        "step": "B",
+        "alter": -1,
+        "octave": 3
+      }
+    ],
+    [
+      {
+        "step": "D",
+        "alter": -1,
+        "octave": 3
+      },
+      {
+        "step": "E",
+        "alter": -1,
+        "octave": 3
+      },
+      {
+        "step": "F",
+        "alter": 0,
+        "octave": 3
+      },
+      {
+        "step": "G",
+        "alter": 0,
+        "octave": 3
+      }
+    ],
+    [
+      {
+        "step": "B",
+        "alter": -1,
+        "octave": 2
+      },
+      {
+        "step": "C",
+        "alter": 0,
+        "octave": 3
+      },
+      {
+        "step": "D",
+        "alter": 0,
+        "octave": 3
+      },
+      {
+        "step": "E",
+        "alter": 0,
+        "octave": 3
+      }
+    ],
+    [
+      {
+        "step": "A",
+        "alter": 0,
+        "octave": 3
+      },
+      {
+        "step": "B",
+        "alter": 0,
+        "octave": 3
+      },
+      {
+        "step": "D",
+        "alter": -1,
+        "octave": 4
+      },
+      {
+        "step": "E",
+        "alter": -1,
+        "octave": 4
+      }
+    ],
+    [
+      {
+        "step": "G",
+        "alter": -1,
+        "octave": 3
+      },
+      {
+        "step": "A",
+        "alter": -1,
+        "octave": 3
+      },
+      {
+        "step": "B",
+        "alter": -1,
+        "octave": 3
+      },
+      {
+        "step": "C",
+        "alter": 0,
+        "octave": 4
+      }
+    ],
+    [
+      {
+        "step": "E",
+        "alter": -1,
+        "octave": 3
+      },
+      {
+        "step": "F",
+        "alter": 0,
+        "octave": 3
+      },
+      {
+        "step": "G",
+        "alter": 0,
+        "octave": 3
+      },
+      {
+        "step": "A",
+        "alter": 0,
+        "octave": 3
+      }
+    ],
+    [
+      {
+        "step": "C",
+        "alter": 0,
+        "octave": 3
+      },
+      {
+        "step": "D",
+        "alter": 0,
+        "octave": 3
+      },
+      {
+        "step": "E",
+        "alter": 0,
+        "octave": 3
+      },
+      {
+        "step": "G",
+        "alter": -1,
+        "octave": 3
+      }
+    ],
+    [
+      {
+        "step": "B",
+        "alter": 0,
+        "octave": 3
+      },
+      {
+        "step": "C",
+        "alter": 1,
+        "octave": 4
+      },
+      {
+        "step": "D",
+        "alter": 1,
+        "octave": 4
+      },
+      {
+        "step": "F",
+        "alter": 0,
+        "octave": 4
+      }
+    ],
+    [
+      {
+        "step": "A",
+        "alter": -1,
+        "octave": 3
+      },
+      {
+        "step": "B",
+        "alter": -1,
+        "octave": 3
+      },
+      {
+        "step": "C",
+        "alter": 0,
+        "octave": 4
+      },
+      {
+        "step": "D",
+        "alter": 0,
+        "octave": 4
+      }
+    ],
+    [
+      {
+        "step": "F",
+        "alter": 0,
+        "octave": 3
+      },
+      {
+        "step": "G",
+        "alter": 0,
+        "octave": 3
+      },
+      {
+        "step": "A",
+        "alter": 0,
+        "octave": 3
+      },
+      {
+        "step": "B",
+        "alter": 0,
+        "octave": 3
+      }
+    ],
+    [
+      {
+        "step": "D",
+        "alter": 0,
+        "octave": 3
+      },
+      {
+        "step": "E",
+        "alter": 0,
+        "octave": 3
+      },
+      {
+        "step": "F",
+        "alter": 1,
+        "octave": 3
+      },
+      {
+        "step": "G",
+        "alter": 1,
+        "octave": 3
+      }
+    ],
+    [
+      {
+        "step": "C",
+        "alter": 1,
+        "octave": 4
+      },
+      {
+        "step": "D",
+        "alter": 1,
+        "octave": 4
+      },
+      {
+        "step": "F",
+        "alter": 0,
+        "octave": 4
+      },
+      {
+        "step": "G",
+        "alter": 0,
+        "octave": 4
+      }
+    ],
+    [
+      {
+        "step": "B",
+        "alter": -1,
+        "octave": 3
+      },
+      {
+        "step": "C",
+        "alter": 0,
+        "octave": 4
+      },
+      {
+        "step": "D",
+        "alter": 0,
+        "octave": 4
+      },
+      {
+        "step": "E",
+        "alter": 0,
+        "octave": 4
+      }
+    ],
+    [
+      {
+        "step": "G",
+        "alter": 0,
+        "octave": 3
+      },
+      {
+        "step": "A",
+        "alter": 0,
+        "octave": 3
+      },
+      {
+        "step": "B",
+        "alter": 0,
+        "octave": 3
+      },
+      {
+        "step": "C",
+        "alter": 1,
+        "octave": 4
+      }
+    ],
+    [
+      {
+        "step": "E",
+        "alter": 0,
+        "octave": 3
+      },
+      {
+        "step": "F",
+        "alter": 1,
+        "octave": 3
+      },
+      {
+        "step": "G",
+        "alter": 1,
+        "octave": 3
+      },
+      {
+        "step": "A",
+        "alter": 1,
+        "octave": 3
+      }
+    ]
+  ],
+  "harmonies": [
+    {
+      "step": "B",
+      "alter": 0,
+      "kind": "augmented-seventh",
+      "text": "aug7",
+      "degrees": [
+        {
+          "value": 11,
+          "alter": 1,
+          "type": "alter"
+        }
+      ]
+    },
+    {
+      "step": "E",
+      "alter": 0,
+      "kind": "augmented-seventh",
+      "text": "aug9",
+      "degrees": [
+        {
+          "value": 9,
+          "alter": 0,
+          "type": "add"
+        }
+      ]
+    },
+    {
+      "step": "A",
+      "alter": 0,
+      "kind": "dominant-ninth",
+      "text": "9",
+      "degrees": [
+        {
+          "value": 11,
+          "alter": 1,
+          "type": "alter"
+        }
+      ]
+    },
+    {
+      "step": "A",
+      "alter": -1,
+      "kind": "dominant-ninth",
+      "text": "9",
+      "degrees": []
+    },
+    {
+      "step": "C",
+      "alter": 1,
+      "kind": "augmented-seventh",
+      "text": "aug7",
+      "degrees": [
+        {
+          "value": 11,
+          "alter": 1,
+          "type": "alter"
+        }
+      ]
+    },
+    {
+      "step": "F",
+      "alter": 1,
+      "kind": "augmented-seventh",
+      "text": "aug9",
+      "degrees": [
+        {
+          "value": 9,
+          "alter": 0,
+          "type": "add"
+        }
+      ]
+    },
+    {
+      "step": "B",
+      "alter": 0,
+      "kind": "dominant-ninth",
+      "text": "9",
+      "degrees": [
+        {
+          "value": 11,
+          "alter": 1,
+          "type": "alter"
+        }
+      ]
+    },
+    {
+      "step": "B",
+      "alter": -1,
+      "kind": "dominant-ninth",
+      "text": "9",
+      "degrees": []
+    },
+    {
+      "step": "E",
+      "alter": -1,
+      "kind": "augmented-seventh",
+      "text": "aug7",
+      "degrees": [
+        {
+          "value": 11,
+          "alter": 1,
+          "type": "alter"
+        }
+      ]
+    },
+    {
+      "step": "A",
+      "alter": -1,
+      "kind": "augmented-seventh",
+      "text": "aug9",
+      "degrees": [
+        {
+          "value": 9,
+          "alter": 0,
+          "type": "add"
+        }
+      ]
+    },
+    {
+      "step": "D",
+      "alter": -1,
+      "kind": "dominant-ninth",
+      "text": "9",
+      "degrees": [
+        {
+          "value": 11,
+          "alter": 1,
+          "type": "alter"
+        }
+      ]
+    },
+    {
+      "step": "C",
+      "alter": 0,
+      "kind": "dominant-ninth",
+      "text": "9",
+      "degrees": []
+    },
+    {
+      "step": "F",
+      "alter": 0,
+      "kind": "augmented-seventh",
+      "text": "aug7",
+      "degrees": [
+        {
+          "value": 11,
+          "alter": 1,
+          "type": "alter"
+        }
+      ]
+    },
+    {
+      "step": "B",
+      "alter": -1,
+      "kind": "augmented-seventh",
+      "text": "aug9",
+      "degrees": [
+        {
+          "value": 9,
+          "alter": 0,
+          "type": "add"
+        }
+      ]
+    },
+    {
+      "step": "E",
+      "alter": -1,
+      "kind": "dominant-ninth",
+      "text": "9",
+      "degrees": [
+        {
+          "value": 11,
+          "alter": 1,
+          "type": "alter"
+        }
+      ]
+    },
+    {
+      "step": "D",
+      "alter": 0,
+      "kind": "dominant-ninth",
+      "text": "9",
+      "degrees": []
+    },
+    {
+      "step": "G",
+      "alter": 0,
+      "kind": "augmented-seventh",
+      "text": "aug7",
+      "degrees": [
+        {
+          "value": 11,
+          "alter": 1,
+          "type": "alter"
+        }
+      ]
+    },
+    {
+      "step": "C",
+      "alter": 0,
+      "kind": "augmented-seventh",
+      "text": "aug9",
+      "degrees": [
+        {
+          "value": 9,
+          "alter": 0,
+          "type": "add"
+        }
+      ]
+    },
+    {
+      "step": "F",
+      "alter": 0,
+      "kind": "dominant-ninth",
+      "text": "9",
+      "degrees": [
+        {
+          "value": 11,
+          "alter": 1,
+          "type": "alter"
+        }
+      ]
+    },
+    {
+      "step": "E",
+      "alter": 0,
+      "kind": "dominant-ninth",
+      "text": "9",
+      "degrees": []
+    },
+    {
+      "step": "A",
+      "alter": 0,
+      "kind": "augmented-seventh",
+      "text": "aug7",
+      "degrees": [
+        {
+          "value": 11,
+          "alter": 1,
+          "type": "alter"
+        }
+      ]
+    },
+    {
+      "step": "D",
+      "alter": 0,
+      "kind": "augmented-seventh",
+      "text": "aug9",
+      "degrees": [
+        {
+          "value": 9,
+          "alter": 0,
+          "type": "add"
+        }
+      ]
+    },
+    {
+      "step": "G",
+      "alter": 0,
+      "kind": "dominant-ninth",
+      "text": "9",
+      "degrees": [
+        {
+          "value": 11,
+          "alter": 1,
+          "type": "alter"
+        }
+      ]
+    },
+    {
+      "step": "F",
+      "alter": 1,
+      "kind": "dominant-ninth",
+      "text": "9",
+      "degrees": []
+    }
+  ]
+}
