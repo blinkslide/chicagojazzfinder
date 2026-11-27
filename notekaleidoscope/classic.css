@@ -74,3 +74,14 @@ body.hide-left .generation,body.hide-right .settings{display:none}
 @media(max-width:1000px){.panel-toggles{display:none}.topbar{height:88px;min-height:88px}.workspace{height:calc(100dvh - 104px)}.topbar .topactions{gap:4px}.topbar .topactions>span{display:none}}
 }
 @media screen{.rest-hint{margin:5px 0 2px;color:#222;font:12px/1.4 Tahoma,Arial,sans-serif}}
+
+/* Quiet seed-cell frames; linked notes share one continuous panel. */
+.seedgrid .seednote{background:transparent;border:0;box-shadow:none}
+.seedgrid .pitch-shell{background:#d4d4d4;border:1px solid #969696;box-shadow:none;padding:5px}
+.seedgrid .pitch-shell>span{color:#444;margin-bottom:5px}
+.seedgrid .pitch-controls{gap:2px}
+.seedgrid .pitch-controls input{background:#f5f5f5;border:1px solid #999;box-shadow:none;min-height:27px}
+.seedgrid .seed-duration{background:#e4e4e4;border:1px solid #969696;box-shadow:none;margin-top:5px}
+.seedgrid.durations-linked .seednote{background:#d4d4d4;border:1px solid #969696;box-shadow:none}
+.seedgrid.durations-linked .pitch-shell{background:transparent;border:0;padding:4px 0 0}
+.seedgrid.durations-linked .seed-duration{margin-top:3px;background:#e4e4e4;border:1px solid #969696}
